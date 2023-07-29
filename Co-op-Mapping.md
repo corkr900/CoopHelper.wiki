@@ -48,4 +48,4 @@ When players join a co-op session, they are assigned a role. A role is indicated
 
 # Feature Requests
 
-Is there something you want to see added to Co-op Helper? Don't be afraid to ask! Either open a ticket here or ping corkr900 on the Celeste Discord server to ask!
+Is there something you want to see added to Co-op Helper? Don't be afraid to ask! Either [open a ticket here](https://github.com/corkr900/CoopHelper/issues) or ping corkr900 on the Celeste Discord server to ask!
