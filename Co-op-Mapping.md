@@ -7,11 +7,11 @@
 
 # The Basics
 
-Co-op Helper does not synchronize vanilla entities. Instead, it creates new entities that are coded in a way that notifies the helper when key events happen, and then broadcasts those updates to other players. On the other player's side, the entity will receive that update and try to replicate what happened. So for example, if a player triggers a synced zip mover, that zip mover notifies the helper that it was triggered, and the helper sends that info to the other player, where their zip mover will receive it and trigger itself.
+Co-op Helper does not synchronize vanilla entities. Instead, it creates new versions of the entities that notify other players' games when key events happen. On the other player's side, the entity will receive that update and try to replicate what happened. So for example, if a player triggers a synced zip mover, that zip mover sends a message to the other player so the other person's zip mover triggers itself.
 
 ### But what does this mean?
 
-This means there is no server-side source of truth like you're used to in most multiplayer games. Desyncs are likely to occur. The synced entities are designed to recover from desyncs on their own, but **you should design your maps in a way that doesn't cause a softlock if an entity desync happens**.
+This means there is no server-side source of truth like you're used to in most multiplayer games. Desyncs are likely to occur. The synced entities are designed to recover from desyncs on their own, but you should design your maps in a way that doesn't cause a softlock if an entity desync happens.
 
 ### Co-op Helper relies on Co-op Sessions.
 
@@ -19,7 +19,7 @@ A co-op session is when 2 or more players "pair up" after entering a map. Doing 
 
 ### Yes, there is significant network latency (high ping). No, it is not the fault of Co-op Helper.
 
-Co-op Helper is subject to the latency limitations of CelesteNet. Considering all this is fan-made for free for a silly platforming game, it's amazing we have this at all, but it also means there aren't fancy low-latency distributed regional servers for it. So speeds will always be slower than that of big title games. At the time of writing this, most players in the USA have about a 300ms ping on CelesteNet, and some areas are higher than that. **You should plan that it will take up to a second for an update from one client to reach the other**, and design your maps accordingly. Lag-dependent rooms aren't fun.
+Co-op Helper is subject to the latency limitations of CelesteNet. Considering all this is fan-made for free for a silly platforming game, it's amazing we have this at all, but it also means there aren't fancy low-latency distributed regional servers for it. So speeds will always be slower than that of big title games you might be used to. At the time of writing this, most players in the USA have about a 300ms ping on CelesteNet, and some areas are higher than that. **You should plan that it will take up to a second for an update from one client to reach the other**, and design your maps accordingly. Lag-dependent rooms aren't fun.
 
 # Starting Your Co-op Map
 
