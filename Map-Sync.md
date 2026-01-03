@@ -15,7 +15,7 @@ This feature may also be useful for making updates to a non-co-op map during pla
 
 Congrats! Now, when the sender saves changes to the map in loenn, the receiver should automatically get the changes.
 
-The map will also be send when the sender reloads the map by pressing F5.
+The map will also be sent when the sender reloads the map by pressing F5.
 
 # Troubleshooting
 
