@@ -2,6 +2,7 @@
 * [Starting your Co-op Map](https://github.com/corkr900/CoopHelper/wiki/Co-op-Mapping#starting-your-co-op-map)
 * [Roles](https://github.com/corkr900/CoopHelper/wiki/Co-op-Mapping#roles)
 * [Flags](https://github.com/corkr900/CoopHelper/wiki/Co-op-Mapping#flags)
+* [Map Sync](https://github.com/corkr900/CoopHelper/wiki/Co-op-Mapping)
 * [Tips and Tricks](https://github.com/corkr900/CoopHelper/wiki/Co-op-Mapping#tips-and-tricks)
 * [Feature Requests](https://github.com/corkr900/CoopHelper/wiki/Co-op-Mapping#feature-requests)
 
