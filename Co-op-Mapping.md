@@ -39,6 +39,10 @@ When players join a co-op session, they are assigned a role. A role is indicated
 * `CoopHelper_SessionRole_2` - Set when the player has role 2
 * ...and so on with roles
 
+# Map Sync for Development and Playtesting
+
+Check out [the Map Sync tool](https://github.com/corkr900/CoopHelper/wiki/Co-op-Mapping). It gives you the ability to push map changes to other people in real time to help you make live changes while playtesting with someone else.
+
 # Tips and Tricks
 
 * You need to place a Session Picker at every place the player may enter the map. For a normal standalone or collab map, this means the start of the map and each checkpoint. Remember to put a session-gate or flag-based equivalent after each one if the map is not playable alone.
