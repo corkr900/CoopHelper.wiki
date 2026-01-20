@@ -10,5 +10,5 @@ Notably, all synced entity types must have a globally unique header value. If yo
 Negative numbers and zero: DO NOT USE. These may be infrastructural status indicators.
     1 ~  9999 - Reserved for Co-op Helper
 10000 ~ 10099 - Reserved for A Friendly Climb
-10100 ~ inf   - Unreserved
+10100 ~ inf   - Unreserved. DO NOT USE without first getting a reservation.
 ```
